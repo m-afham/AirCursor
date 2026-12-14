@@ -100,6 +100,8 @@ AirCursor tells you when a new version is out and shows what's new. Click **Inst
 
 ## Troubleshooting
 
+**Bluetooth headphones connect, but AirCursor keeps waiting for motion.** AirCursor needs motion data from [supported headphones](#requirements). If your headphones only provide audio, you can keep them selected and use [the built-in macOS controls for pointing, clicking, scrolling, and switching desktops](docs/macos-head-pointer.md).
+
 **The pointer doesn't move.** AirPods only send head-tracking data to the device they're *playing audio for*. If your iPhone has them, or your Mac's sound output is set to its speakers, no motion arrives. Put the AirPods in, then choose them under **Control Center › Sound**. AirCursor switches the Mac's output to your AirPods automatically when it can, and warns you when it can't.
 
 **After updating from 1.0.6 or earlier, the pointer doesn't move even though Accessibility is on.** Those versions were signed per build, and macOS keeps the old build's permission. Switching it off and on doesn't fix that. Open **System Settings › Privacy & Security › Accessibility**, select AirCursor, remove it with the **−** button, then click **Open Settings** in AirCursor's guided tour and switch it on again. Releases from 1.0.7 on share one signing identity, so permissions carry over to later updates.
